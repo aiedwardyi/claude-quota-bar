@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/demo-animated.gif" alt="claude-usage-monitor demo">
+  <img src="./assets/demo-animated.webp" alt="Claude Usage Monitor in Claude Code. The 5-hour bar drains from green to yellow to red, then refills when the limit resets.">
   <br>
   <sub>Real-time usage tracking - green to yellow to red as your session progresses.</sub>
 </p>
